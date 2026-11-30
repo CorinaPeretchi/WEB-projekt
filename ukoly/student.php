@@ -2,7 +2,7 @@
 // Ulozeni informaci o studentovi do proměnnych
 $jmeno = "Corina Peretchi";
 $vek = 18;
-$trida = "1. ročnik IT";
+$trida = "2.ročnik IT";
 $vyska = 1.50;
 $jeStudent = true;
 $jazyk = "PHP";
