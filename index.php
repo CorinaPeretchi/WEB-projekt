@@ -11,7 +11,7 @@
 <body>
 
     <div class="container header">
-        <h1>Ahoj, jmenuji se [TVÉ JMÉNO]!</h1>
+        <h1>Ahoj, jmenuji se Corina</h1>
         <p>Vítej na mé osobní webové stránce ♡</p>
     </div>
 
